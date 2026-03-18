@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Staatliches&display=swap');
+
+:root {
+  --primary: #FFC107; /* Vibrant Yellow */
+  --primary-dark: #FFB300;
+  --secondary: #111111; /* Deep Black */
+  --text-white: #FFFFFF;
+  --text-primary: #111111;
+  --bg-white: #FFFFFF;
+  --bg-gray: #F5F5F5;
+  --accent-red: #E4002B; /* Small touch of red for legacy/contrast if needed, though user said use yellow */
+  
+  --font-heading: 'Staatliches', cursive;
+  --font-body: 'Outfit', sans-serif;
+  
+  --header-height: 80px;
+  --container-max-width: 1200px;
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-white);
+  color: var(--secondary);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .brand-font {
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition-smooth);
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 32px;
+  border-radius: 50px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  border: none;
+  font-family: var(--font-body);
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--secondary);
+}
+
+.btn-primary:hover {
+  background-color: var(--secondary);
+  color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.btn-outline {
+  border: 2px solid var(--secondary);
+  background: transparent;
+  color: var(--secondary);
+}
+
+.btn-outline:hover {
+  background-color: var(--secondary);
+  color: var(--primary);
+}
+
+/* Super Script Square Utiltiy */
+.square-sup {
+  font-size: 0.6em;
+  vertical-align: super;
+  margin-left: -2px;
+}
+
+/* Base Layout */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* Animations */
+@keyframes crunch {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05) rotate(1deg); }
+  100% { transform: scale(1); }
+}
+
+.crunch-effect {
+  animation: crunch 0.2s ease-in-out;
+}
