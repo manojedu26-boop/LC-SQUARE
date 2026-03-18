@@ -6,12 +6,12 @@ import wingsImg from '../assets/images/wings.png';
 import heroImg from '../assets/images/hero_chicken.png';
 
 const allDeals = [
-  { id: 'd1', name: 'King Pride Box', desc: 'Bucket + Burger + Fries + Drink. The complete throne feast.', price: 499, originalPrice: 699, image: dealBundle },
-  { id: 'd2', name: 'Midnight Roar', desc: '10pc Wings + Dip. For those late-night hunters.', price: 349, originalPrice: 499, image: dealMidnight },
-  { id: 'd3', name: 'Lunch Legend', desc: 'Classic Zinger + Fries + Drink. Quick bite, heavy punch.', price: 229, originalPrice: 349, image: heroImg },
-  { id: 'd4', name: 'Wing Wednesday', desc: 'Flat 50% Off on all chicken wings. All day long.', price: 199, originalPrice: 399, image: wingsImg },
-  { id: 'd5', name: 'Student Stalk', desc: 'Double Patty Burger + Drink at a special student price.', price: 149, originalPrice: 249, image: dealBundle },
-  { id: 'd6', name: 'Early Bird Pride', desc: 'Breakfast muffins and golden coffee.', price: 129, originalPrice: 199, image: heroImg },
+  { id: 'd1', name: 'King Pride Box', desc: 'Bucket + Burger + Fries + Drink. The complete throne feast.', price: 499, originalPrice: 699, image: dealBundle, category: 'burgers' },
+  { id: 'd2', name: 'Midnight Roar', desc: '10pc Wings + Dip. For those late-night hunters.', price: 349, originalPrice: 499, image: dealMidnight, category: 'wings' },
+  { id: 'd3', name: 'Lunch Legend', desc: 'Classic Zinger + Fries + Drink. Quick bite, heavy punch.', price: 229, originalPrice: 349, image: heroImg, category: 'burgers' },
+  { id: 'd4', name: 'Wing Wednesday', desc: 'Flat 50% Off on all chicken wings. All day long.', price: 199, originalPrice: 399, image: wingsImg, category: 'wings' },
+  { id: 'd5', name: 'Student Stalk', desc: 'Double Patty Burger + Drink at a special student price.', price: 149, originalPrice: 249, image: dealBundle, category: 'burgers' },
+  { id: 'd6', name: 'Early Bird Pride', desc: 'Breakfast muffins and golden coffee.', price: 129, originalPrice: 199, image: heroImg, category: 'sweets' },
 ];
 
 const AllDealsPage = ({ addToCart }) => {
