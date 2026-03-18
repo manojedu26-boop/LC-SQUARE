@@ -15,12 +15,14 @@ const ReactiveSearch = () => {
   );
 
   useEffect(() => {
-    if (query.trim() === "") {
+    const term = query.trim().toLowerCase();
+    if (term === "") {
       setResults([]);
     } else {
       const filtered = allItems.filter(item => 
-        item.name.toLowerCase().includes(query.toLowerCase()) || 
-        item.desc.toLowerCase().includes(query.toLowerCase())
+        item.name.toLowerCase().includes(term) || 
+        item.desc.toLowerCase().includes(term) ||
+        item.category.toLowerCase().includes(term)
       );
       setResults(filtered.slice(0, 5));
     }

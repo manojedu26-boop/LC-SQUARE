@@ -13,7 +13,7 @@ const CategoryPage = ({ addToCart }) => {
   }, [id]);
 
   const handleAddToCart = (item) => {
-    addToCart(item);
+    addToCart({ ...item, category: id });
     setToast({ 
       msg: `Added ${item.name}!`, 
       complement: id === 'burgers' ? "Add Fries for ₹49?" : "Add a cold Lion Dew?" 
