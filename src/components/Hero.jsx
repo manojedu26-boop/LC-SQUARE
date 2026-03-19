@@ -132,10 +132,7 @@ const Hero = () => {
           </div>
 
           <div className="cta-area mt-40">
-             <button className="btn-mega-yellow" ref={ctaRef}>
-                ORDER NOW - GET 20% OFF
-             </button>
-             <div className="trust-badges flex gap-25 mt-20">
+             <div className="trust-badges flex gap-25">
                 <span className="badge-item"><CheckCircle size={14} color="#FFC107" /> Free Delivery</span>
                 <span className="badge-item"><CheckCircle size={14} color="#FFC107" /> Ready in 15 Min</span>
                 <span className="badge-item"><Trophy size={14} color="#FFC107" /> 1,247 orders today</span>

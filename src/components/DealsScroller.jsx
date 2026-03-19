@@ -5,10 +5,10 @@ import wingsImg from '../assets/images/wings.png';
 import heroImg from '../assets/images/hero_chicken.png';
 
 const deals = [
-  { id: 1, title: 'King Pride Box', desc: 'Bucket + Burger + Fries + Drink', price: '₹499', image: dealBundle },
-  { id: 2, name: 'Midnight Roar', desc: '10pc Wings + Dip', price: '₹349', image: dealMidnight },
-  { id: 3, name: 'Lunch Legend', desc: 'Zinger + Fries + Drink', price: '₹229', image: heroImg },
-  { id: 4, name: 'Wing Wednesday', desc: 'Flat 50% Off on Wings', price: '₹199', image: wingsImg },
+  { id: 1, title: 'King Pride Box', desc: 'Bucket + Burger + Fries + Drink', price: '₹499', originalPrice: '₹650', image: dealBundle },
+  { id: 2, name: 'Midnight Roar', desc: '10pc Wings + Dip', price: '₹349', originalPrice: '449', image: dealMidnight },
+  { id: 3, name: 'Lunch Legend', desc: 'Zinger + Fries + Drink', price: '₹229', originalPrice: '399', image: heroImg },
+  { id: 4, name: 'Wing Wednesday', desc: 'Flat 50% Off on Wings', price: '₹199', originalPrice: '399', image: wingsImg },
 ];
 
 const DealsScroller = () => {
@@ -31,7 +31,10 @@ const DealsScroller = () => {
                 <div className="d-info">
                   <h3>{deal.title || deal.name}</h3>
                   <div className="d-bottom">
-                    <span className="d-price">{deal.price}</span>
+                    <div className="d-price-box">
+                       {deal.originalPrice && <span className="d-old-price">₹{deal.originalPrice.replace('₹','')}</span>}
+                       <span className="d-price">{deal.price}</span>
+                    </div>
                     <button className="claim-btn-final">Get Deal</button>
                   </div>
                 </div>
@@ -76,6 +79,8 @@ const DealsScroller = () => {
         .d-info h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 15px; color: #111; }
         .d-bottom { display: flex; justify-content: space-between; align-items: center; }
 
+        .d-price-box { display: flex; align-items: baseline; gap: 8px; }
+        .d-old-price { font-size: 0.9rem; color: #888; text-decoration: line-through; font-weight: 600; }
         .d-price { font-size: 1.5rem; font-weight: 900; color: #E4002B; }
         .claim-btn-final { background: #E4002B; color: #fff; border: none; padding: 10px 20px; font-weight: 800; cursor: pointer; text-transform: uppercase; border-radius: 4px; font-size: 0.8rem; }
 
